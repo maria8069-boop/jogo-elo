@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo Eloiza | Jogos Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Jogo Eloiza inicio">
+      <span class="brand-mark">PR</span>
+      <span>Jogo Eloiza</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Menu principal">
+      <a href="#jogos">Jogos</a>
+      <a href="#anuncios">Anuncios</a>
+      <a href="#forum">Forum</a>
+      <a href="#ranking">Ranking</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="search-button" type="button" aria-label="Pesquisar jogos">
+        <span></span>
+      </button>
+      <button class="account-button" type="button" data-open-auth="login">Entrar</button>
+      <button class="profile-button" type="button" hidden>
+        <span class="profile-avatar">U</span>
+        <span class="profile-name">Usuario</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Escolhidos com carinho</p>
+        <h1 id="hero-title">Um cantinho de jogos para se divertir agora</h1>
+        <p>Entre, escolha um desafio e jogue no seu ritmo. Aqui tem aventuras leves, fases criativas e novidades separadas para deixar a pausa mais divertida.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#jogos">Escolher um jogo</a>
+          <a class="secondary-action" href="#anuncios">Ver novidades</a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Jogo em destaque: Neon Runner">
+        <div class="console-screen">
+          <div class="pixel-sky"></div>
+          <div class="track"></div>
+          <div class="runner"></div>
+          <div class="coin coin-one"></div>
+          <div class="coin coin-two"></div>
+          <div class="coin coin-three"></div>
+        </div>
+        <div class="featured-game">
+          <span>Dica da vez</span>
+          <strong>Neon Runner</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-strip" id="anuncios" aria-label="Anuncios de jogos">
+      <article class="ad-banner ad-primary">
+        <span class="ad-label">Novidade</span>
+        <h2>Desafios para hoje</h2>
+        <p>Experimente um jogo diferente, descubra uma fase nova e volte quando quiser continuar.</p>
+        <button type="button">Conferir</button>
+      </article>
+
+      <article class="ad-banner ad-secondary">
+        <span class="ad-label">Comunidade</span>
+        <h2>Ranking dos jogadores</h2>
+        <p>Jogue, melhore sua pontuacao e acompanhe quem esta mandando bem por aqui.</p>
+        <button type="button">Participar</button>
+      </article>
+
+      <article class="ad-banner ad-tertiary">
+        <span class="ad-label">Patrocinado</span>
+        <h2>Pacote pro jogador</h2>
+        <p>Organize seu setup, acompanhe novidades e entre no forum para trocar dicas.</p>
+        <a href="#forum">Abrir forum</a>
+      </article>
+    </section>
+
+    <div class="content-layout">
+      <div class="article-column">
+        <section class="games-section" id="jogos" aria-labelledby="games-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Sua proxima partida</p>
+              <h2 id="games-title">Escolha o jogo que combina com seu momento</h2>
+            </div>
+
+            <div class="filters" aria-label="Filtrar jogos">
+              <button class="filter active" type="button" data-filter="todos">Todos</button>
+              <button class="filter" type="button" data-filter="acao">Acao</button>
+              <button class="filter" type="button" data-filter="corrida">Corrida</button>
+              <button class="filter" type="button" data-filter="puzzle">Puzzle</button>
+            </div>
+          </div>
+
+          <div class="games-grid">
+            <article class="game-card" data-category="acao" data-game="galaxy">
+              <div class="game-art art-arcade">
+                <span class="planet"></span>
+                <span class="ship"></span>
+                <span class="laser"></span>
+              </div>
+              <div class="game-info">
+                <span>Acao</span>
+                <h3>Galaxy Blaster</h3>
+                <p>Para quem quer acao rapida, brilho na tela e uma partida sem enrolacao.</p>
+                <button type="button" class="play-button" data-game="galaxy">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="corrida" data-game="turbo">
+              <div class="game-art art-race">
+                <span class="road"></span>
+                <span class="car"></span>
+              </div>
+              <div class="game-info">
+                <span>Corrida</span>
+                <h3>Turbo Candy</h3>
+                <p>Acelere em pistas coloridas e tente chegar cada vez mais longe.</p>
+                <button type="button" class="play-button" data-game="turbo">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="puzzle" data-game="crystal">
+              <div class="game-art art-puzzle">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="game-info">
+                <span>Puzzle</span>
+                <h3>Crystal Match</h3>
+                <p>Um desafio mais tranquilo para pensar, combinar pecas e superar sua marca.</p>
+                <button type="button" class="play-button" data-game="crystal">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="acao" data-game="magic">
+              <div class="game-art art-fantasy">
+                <span class="castle"></span>
+                <span class="moon"></span>
+              </div>
+              <div class="game-info">
+                <span>Aventura</span>
+                <h3>Magic Quest</h3>
+                <p>Entre em uma aventura com mapas, descobertas e aquela vontade de ver a proxima fase.</p>
+                <button type="button" class="play-button" data-game="magic">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="acao" data-game="blocks">
+              <div class="game-art art-blocks">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="game-info">
+                <span>Arcade</span>
+                <h3>Pink Breaker</h3>
+                <p>Quebre os blocos, controle a bola e tente limpar a tela inteira.</p>
+                <button type="button" class="play-button" data-game="blocks">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="puzzle" data-game="snake">
+              <div class="game-art art-snake">
+                <span class="snake-dot dot-one"></span>
+                <span class="snake-dot dot-two"></span>
+                <span class="snake-dot dot-three"></span>
+                <span class="snake-food"></span>
+              </div>
+              <div class="game-info">
+                <span>Classico</span>
+                <h3>Snake Neon</h3>
+                <p>Um classico simples de entender e dificil de largar: cresca sem encostar nos limites.</p>
+                <button type="button" class="play-button" data-game="snake">Jogar</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="acao">
+              <div class="game-art game-preview">
+                <iframe src="https://coruscating-biscuit-1ff3af.netlify.app/" title="Previa do jogo PARKOUR" loading="lazy"></iframe>
+              </div>
+              <div class="game-info">
+                <span>Jogo adicionado</span>
+                <h3>PARKOUR </h3>
+                <p>Corra, pule e procure o melhor caminho em um desafio de movimento.</p>
+                <a class="external-game-link" href="https://coruscating-biscuit-1ff3af.netlify.app/">Jogar</a>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="corrida">
+              <div class="game-art game-preview">
+                <iframe src="https://mellow-pithivier-0a980d.netlify.app/" title="Previa do jogo BRANCA DE NEVE" loading="lazy"></iframe>
+              </div>
+              <div class="game-info">
+                <span>Jogo adicionado</span>
+                <h3>BRANCA DE NEVE</h3>
+                <p>Uma aventura com clima de historia, feita para explorar com calma.</p>
+                <a class="external-game-link" href="https://mellow-pithivier-0a980d.netlify.app/">Jogar</a>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="puzzle">
+              <div class="game-art game-preview">
+                <iframe src="https://spiffy-rugelach-0f95c1.netlify.app/" title="Previa do jogo BOB ESPONJA" loading="lazy"></iframe>
+              </div>
+              <div class="game-info">
+                <span>Jogo adicionado</span>
+                <h3>BOB ESPONJA</h3>
+                <p>Um jogo divertido e leve para entrar rapido na brincadeira.</p>
+                <a class="external-game-link" href="https://spiffy-rugelach-0f95c1.netlify.app/">Jogar</a>
+              </div>
+            </article>
+
+            <article class="game-card" data-category="acao">
+              <div class="game-art game-preview">
+                <iframe src="https://superb-blini-f25780.netlify.app/" title="Previa do jogo JOGO DO SAPO" loading="lazy"></iframe>
+              </div>
+              <div class="game-info">
+                <span>Jogo adicionado</span>
+                <h3>JOGO DO SAPO</h3>
+                <p>Salte com cuidado, teste sua mira e veja ate onde consegue chegar.</p>
+                <a class="external-game-link" href="https://superb-blini-f25780.netlify.app/">Jogar</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="ranking" id="ranking" aria-labelledby="ranking-title">
+          <div>
+            <p class="eyebrow">Quem esta brilhando</p>
+            <h2 id="ranking-title">Top jogadores</h2>
+          </div>
+
+          <ol class="ranking-list">
+            <li><span>LunaPlay</span><strong>98.450 pts</strong></li>
+            <li><span>RoxoMax</span><strong>92.300 pts</strong></li>
+            <li><span>PinkStar</span><strong>87.110 pts</strong></li>
+          </ol>
+        </section>
+
+        <section class="forum-section" id="forum" aria-labelledby="forum-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Comunidade</p>
+              <h2 id="forum-title">Forum dos jogadores</h2>
+            </div>
+            <button class="secondary-action" type="button" data-open-auth="profile">Alterar minhas informacoes</button>
+          </div>
+
+          <form class="forum-form" id="forumForm" novalidate>
+            <div class="form-grid">
+              <label>
+                Titulo
+                <input type="text" name="title" maxlength="70" placeholder="Ex: Dica para passar de fase" required>
+                <span class="field-error"></span>
+              </label>
+
+              <label>
+                Categoria
+                <select name="category">
+                  <option value="Dicas">Dicas</option>
+                  <option value="Duvidas">Duvidas</option>
+                  <option value="Ranking">Ranking</option>
+                  <option value="Novidades">Novidades</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Mensagem
+              <textarea name="message" rows="4" maxlength="420" placeholder="Escreva sua mensagem para a comunidade" required></textarea>
+              <span class="field-error"></span>
+            </label>
+
+            <div class="forum-actions">
+              <button class="primary-action" type="submit">Publicar no forum</button>
+              <button class="secondary-action" type="button" id="clearForumButton">Limpar posts</button>
+            </div>
+          </form>
+
+          <div class="forum-list" id="forumList" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <aside class="ad-rail" aria-label="Propagandas relacionadas aos jogos">
+        <p class="eyebrow">Propagandas</p>
+        <article class="side-ad side-ad-hot">
+          <span>Oferta gamer</span>
+          <h2>Controle sem fio</h2>
+          <p>Mais conforto para jogar corrida, parkour e arcade.</p>
+          <a href="#jogos">Ver jogos</a>
+        </article>
+
+        <article class="side-ad side-ad-soft">
+          <span>Combo da pausa</span>
+          <h2>Fone + teclado</h2>
+          <p>Para ouvir cada efeito e responder rapido nas partidas.</p>
+          <a href="#ranking">Ver ranking</a>
+        </article>
+
+        <article class="side-ad side-ad-dark">
+          <span>Novidade</span>
+          <h2>Desafio neon</h2>
+          <p>Escolha um jogo de acao e tente bater sua pontuacao.</p>
+          <a href="#jogos">Jogar agora</a>
+        </article>
+
+        <article class="side-ad side-ad-forum">
+          <span>Forum</span>
+          <h2>Compartilhe dicas</h2>
+          <p>Publique estrategias, tire duvidas e conheca outros jogadores.</p>
+          <a href="#forum">Entrar no forum</a>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <div class="game-modal" id="gameModal" aria-hidden="true">
+    <div class="game-window" role="dialog" aria-modal="true" aria-labelledby="activeGameTitle">
+      <div class="game-window-header">
+        <div>
+          <span class="eyebrow">Jogando agora</span>
+          <h2 id="activeGameTitle">Galaxy Blaster</h2>
+        </div>
+        <button class="close-game" type="button" aria-label="Fechar jogo">X</button>
+      </div>
+
+      <div class="game-hud">
+        <span>Pontos: <strong id="scoreValue">0</strong></span>
+        <span>Tempo: <strong id="timeValue">30</strong>s</span>
+      </div>
+
+      <canvas id="gameCanvas" width="720" height="420" aria-label="Area do jogo"></canvas>
+
+      <div class="game-controls" aria-label="Controles do jogo">
+        <button type="button" data-move="up">Cima</button>
+        <div>
+          <button type="button" data-move="left">Esq</button>
+          <button type="button" data-move="down">Baixo</button>
+          <button type="button" data-move="right">Dir</button>
+        </div>
+      </div>
+
+      <p class="game-tip" id="gameTip">Use as setas do teclado ou os botoes para pegar os itens brilhantes.</p>
+    </div>
+  </div>
+
+  <div class="auth-modal" id="authModal" aria-hidden="true">
+    <div class="auth-panel" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="close-auth" type="button" aria-label="Fechar">X</button>
+
+      <div class="auth-intro">
+        <p class="eyebrow">Sua conta</p>
+        <h2 id="authTitle">Entrar no Jogo Eloiza</h2>
+        <p>Salve seus dados neste navegador, personalize seu perfil e continue jogando com sua conta.</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist" aria-label="Acesso de usuario">
+        <button class="auth-tab active" type="button" data-auth-view="login">Login</button>
+        <button class="auth-tab" type="button" data-auth-view="register">Registro</button>
+        <button class="auth-tab" type="button" data-auth-view="profile" disabled>Informacoes</button>
+      </div>
+
+      <p class="auth-message" id="authMessage" aria-live="polite"></p>
+
+      <form class="auth-view active" id="loginForm" data-auth-view-panel="login" novalidate>
+        <label>
+          Email
+          <input type="email" name="email" autocomplete="email" placeholder="voce@email.com" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label>
+          Senha
+          <input type="password" name="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" name="remember" checked>
+          <span>Manter conectado</span>
+        </label>
+
+        <button class="primary-action form-action" type="submit">Entrar</button>
+        <button class="link-action" type="button" data-open-auth="register">Criar uma conta nova</button>
+      </form>
+
+      <form class="auth-view" id="registerForm" data-auth-view-panel="register" novalidate>
+        <div class="form-grid">
+          <label>
+            Nome completo
+            <input type="text" name="name" autocomplete="name" placeholder="Seu nome" minlength="3" required>
+            <span class="field-error"></span>
+          </label>
+
+          <label>
+            Nome de jogador
+            <input type="text" name="nickname" autocomplete="nickname" placeholder="Player123" minlength="3" maxlength="18" required>
+            <span class="field-error"></span>
+          </label>
+        </div>
+
+        <label>
+          Email
+          <input type="email" name="email" autocomplete="email" placeholder="voce@email.com" required>
+          <span class="field-error"></span>
+        </label>
+
+        <div class="form-grid">
+          <label>
+            Senha
+            <input type="password" name="password" autocomplete="new-password" placeholder="Minimo 6 caracteres" minlength="6" required>
+            <span class="field-error"></span>
+          </label>
+
+          <label>
+            Confirmar senha
+            <input type="password" name="confirmPassword" autocomplete="new-password" placeholder="Repita a senha" minlength="6" required>
+            <span class="field-error"></span>
+          </label>
+        </div>
+
+        <div class="form-grid">
+          <label>
+            Telefone
+            <input type="tel" name="phone" autocomplete="tel" placeholder="(11) 99999-9999">
+            <span class="field-error"></span>
+          </label>
+
+          <label>
+            Data de nascimento
+            <input type="date" name="birthdate" autocomplete="bday">
+            <span class="field-error"></span>
+          </label>
+        </div>
+
+        <label>
+          Jogo favorito
+          <select name="favoriteGame">
+            <option value="Galaxy Blaster">Galaxy Blaster</option>
+            <option value="Turbo Candy">Turbo Candy</option>
+            <option value="Crystal Match">Crystal Match</option>
+            <option value="Magic Quest">Magic Quest</option>
+            <option value="Pink Breaker">Pink Breaker</option>
+            <option value="Snake Neon">Snake Neon</option>
+          </select>
+        </label>
+
+        <label>
+          Bio
+          <textarea name="bio" rows="3" maxlength="160" placeholder="Conte um pouco sobre voce"></textarea>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" name="terms" required>
+          <span>Aceito criar minha conta neste navegador</span>
+        </label>
+
+        <button class="primary-action form-action" type="submit">Registrar</button>
+      </form>
+
+      <section class="auth-view profile-view" data-auth-view-panel="profile">
+        <div class="profile-summary">
+          <span class="profile-avatar large" id="profileAvatar">U</span>
+          <div>
+            <h3 id="profileDisplayName">Usuario</h3>
+            <p id="profileDisplayEmail">email@exemplo.com</p>
+          </div>
+        </div>
+
+        <form id="profileForm" novalidate>
+          <div class="form-grid">
+            <label>
+              Nome completo
+              <input type="text" name="name" minlength="3" required>
+              <span class="field-error"></span>
+            </label>
+
+            <label>
+              Nome de jogador
+              <input type="text" name="nickname" minlength="3" maxlength="18" required>
+              <span class="field-error"></span>
+            </label>
+          </div>
+
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required>
+            <span class="field-error"></span>
+          </label>
+
+          <div class="form-grid">
+            <label>
+              Telefone
+              <input type="tel" name="phone" autocomplete="tel">
+            </label>
+
+            <label>
+              Data de nascimento
+              <input type="date" name="birthdate" autocomplete="bday">
+            </label>
+          </div>
+
+          <label>
+            Jogo favorito
+            <select name="favoriteGame">
+              <option value="Galaxy Blaster">Galaxy Blaster</option>
+              <option value="Turbo Candy">Turbo Candy</option>
+              <option value="Crystal Match">Crystal Match</option>
+              <option value="Magic Quest">Magic Quest</option>
+              <option value="Pink Breaker">Pink Breaker</option>
+              <option value="Snake Neon">Snake Neon</option>
+            </select>
+          </label>
+
+          <label>
+            Bio
+            <textarea name="bio" rows="3" maxlength="160"></textarea>
+          </label>
+
+          <button class="primary-action form-action" type="submit">Salvar informacoes</button>
+        </form>
+
+        <form id="passwordForm" class="password-form" novalidate>
+          <h3>Alterar senha</h3>
+          <div class="form-grid">
+            <label>
+              Senha atual
+              <input type="password" name="currentPassword" autocomplete="current-password" required>
+              <span class="field-error"></span>
+            </label>
+
+            <label>
+              Nova senha
+              <input type="password" name="newPassword" autocomplete="new-password" minlength="6" required>
+              <span class="field-error"></span>
+            </label>
+          </div>
+
+          <button class="secondary-action form-action" type="submit">Alterar senha</button>
+        </form>
+
+        <div class="profile-actions">
+          <button class="secondary-action" type="button" id="logoutButton">Sair da conta</button>
+          <button class="danger-action" type="button" id="deleteAccountButton">Excluir conta</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="chatbot" id="chatbot" aria-label="Chatbot de ajuda">
+    <button class="chat-toggle" id="chatToggle" type="button" aria-label="Abrir chatbot">
+      <span>?</span>
+    </button>
+
+    <div class="chat-window" id="chatWindow" aria-hidden="true">
+      <div class="chat-header">
+        <div>
+          <span class="eyebrow">Assistente</span>
+          <h2>EloBot</h2>
+        </div>
+        <button class="chat-close" id="chatClose" type="button" aria-label="Fechar chatbot">X</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+      <div class="chat-suggestions" aria-label="Perguntas rapidas">
+        <button type="button" data-chat-suggestion="Como criar minha conta?">Conta</button>
+        <button type="button" data-chat-suggestion="Como postar no forum?">Forum</button>
+        <button type="button" data-chat-suggestion="Quais jogos posso jogar?">Jogos</button>
+      </div>
+
+      <form class="chat-form" id="chatForm">
+        <label class="sr-only" for="chatInput">Mensagem para o chatbot</label>
+        <input id="chatInput" name="message" type="text" autocomplete="off" maxlength="180" placeholder="Digite sua pergunta">
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
